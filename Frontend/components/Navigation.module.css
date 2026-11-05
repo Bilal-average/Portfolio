@@ -1,0 +1,29 @@
+/* Navigation.module.css */
+
+.sideNav {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  opacity: 0.6;
+}
+
+.bar {
+  width: 20px;
+  height: 2px;
+  background-color: gray;
+  transition: width 0.3s ease;
+}
+
+.active {
+  opacity: 1;
+}
+
+.active .bar {
+  width: 50px;
+  background-color: black;
+}
